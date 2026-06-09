@@ -1,9 +1,11 @@
 print("Hola Mundo")
 
-# texto = string
-miVariable = "Hola "
-miVariable2 = "como estas"
+# texto = string Quede en esta parte del programa 
+miVariable = True
+miVariable2 = False
 
-variableFinal = miVariable + miVariable2
+# operadores como (and) devuelve
+# operadores como (or) compara las 2 variables expresiones y devuelve
+variableFinal = miVariable or miVariable2 
 
 print(variableFinal)
